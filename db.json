@@ -1,0 +1,334 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Karthi",
+      "email": "karthi@gmail.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Venkat",
+      "email": "venkat@gmail.com",
+      "password": "123",
+      "role": "manager"
+    },
+    {
+      "id": "3",
+      "name": "Soundhar",
+      "email": "soundhar@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "IvOmCnv1uWE",
+      "name": "sound",
+      "email": "sound@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "tGJPuq1U3EE",
+      "name": "kumar",
+      "email": "kumar@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "0vk1IUict-A",
+      "name": "rajan",
+      "email": "rajan@gmail.com",
+      "password": "1234",
+      "role": "staff"
+    },
+    {
+      "id": "UjIojlMSGtQ",
+      "name": "ram",
+      "email": "ram@gmail.com",
+      "password": "1234",
+      "role": "staff"
+    },
+    {
+      "id": "Uw-HMpuMlv8",
+      "name": "sou",
+      "email": "sou@gmail.com",
+      "password": "1234",
+      "role": "staff"
+    },
+    {
+      "id": "rdHHDP06IfQ",
+      "name": "ash",
+      "email": "ash@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "STilcsaFSzw",
+      "name": "hit",
+      "email": "hit@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "DOq0L_q6F9s",
+      "name": "gokul",
+      "email": "gokul@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "ZlP_gEcDxJk",
+      "name": "ssg",
+      "email": "ssg@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "hTIq5iz5R80",
+      "name": "dd",
+      "email": "dd@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "3EdJG0UgOeY",
+      "name": "mi",
+      "email": "mi@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "cnOruKi5Vxg",
+      "name": "vino",
+      "email": "vino@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "C3OpoJKC_Tg",
+      "name": "aswin",
+      "email": "aswin@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "FatB6qW-R_4",
+      "name": "vv",
+      "email": "vv@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "8KACrUE8bHA",
+      "name": "hitman",
+      "email": "hitman@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "_YXtqLkcbNk",
+      "name": "soundar",
+      "email": "soundar@gmail.com",
+      "password": "123",
+      "role": "staff"
+    },
+    {
+      "id": "viewer-1",
+      "name": "Viewer Account",
+      "email": "viewer@gmail.com",
+      "password": "123",
+      "role": "viewer"
+    },
+    {
+      "id": "FSY5fVb238U",
+      "name": "soundharrajan",
+      "email": "soundharrajan@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "m9k1GVFe4jA",
+      "name": "sharma",
+      "email": "sharma@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "__NiZSEHbt4",
+      "name": "ssm",
+      "email": "ssm@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "ES1eWW96z38",
+      "name": "ss",
+      "email": "ss@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "4T9kRQ733tg",
+      "name": "view",
+      "email": "view@gamil.com",
+      "password": "123",
+      "role": "Viewer"
+    },
+    {
+      "id": "GoRMzzwZWGw",
+      "name": "views",
+      "email": "views@gmail.com",
+      "password": "123",
+      "role": "Viewer"
+    },
+    {
+      "id": "Sa9fuZvJHIQ",
+      "name": "rohit",
+      "email": "rohit@gmail.com",
+      "password": "123",
+      "role": "Viewer"
+    },
+    {
+      "id": "i2ybypQz0a4",
+      "name": "ro",
+      "email": "ro@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "2QAhkDV8D18",
+      "name": "ad",
+      "email": "ad@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "-oq9naVrFvA",
+      "name": "sta",
+      "email": "sta@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "d-pnB9OhzDg",
+      "name": "ppp",
+      "email": "ppp@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "vNoTmcNfZhE",
+      "name": "soundhar1",
+      "email": "soundhar1@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "V4DYAFvKDPY",
+      "name": "soundhar2",
+      "email": "soundhar2@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "lLy-QM2G0ng",
+      "name": "sss",
+      "email": "sss@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "X_XS5xNGIWU",
+      "name": "pr",
+      "email": "pr@gmail.com",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "lyqx70KDJM4",
+      "name": "pr",
+      "email": "pr@gmail",
+      "password": "123",
+      "role": "Staff"
+    },
+    {
+      "id": "jY5h24HsAMY",
+      "name": "123",
+      "email": "123@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "EIxW_vKODXU",
+      "name": "rr",
+      "email": "rr@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    },
+    {
+      "id": "HzH8gSrrnOU",
+      "name": "sound1",
+      "email": "sound1@gmail.com",
+      "password": "123",
+      "role": "Admin"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "1",
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "stock": 45,
+      "price": 25.99,
+      "status": "In Stock"
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "stock": 12,
+      "price": 89.99,
+      "status": "Low Stock"
+    },
+    {
+      "id": "3",
+      "name": "24-inch Monitor",
+      "category": "Electronics",
+      "stock": 0,
+      "price": 149.99,
+      "status": "Out of Stock"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "1",
+      "message": "24-inch Monitor is out of stock",
+      "type": "error",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "2",
+      "message": "Mechanical Keyboard stock is running low",
+      "type": "warning",
+      "date": "2026-04-10"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-001",
+      "customer": "Alice Johnson",
+      "status": "Processing",
+      "items": 2,
+      "total": ".00"
+    },
+    {
+      "id": "ORD-002",
+      "customer": "Bob Smith",
+      "status": "Processing",
+      "items": 5,
+      "total": ".00"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
